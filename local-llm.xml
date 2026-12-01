@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Tue, 01 Dec 2026 21:36:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 23:13:09 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Mon 2026-11-30</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-11-30</guid>
-<pubDate>Tue, 01 Dec 2026 21:36:47 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 23:13:09 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@h0g3R@nrw.social/117707752198865605"&gt;Kleiner Zwischenstand zu fully local voice assistant.&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Hagen J (@h0g3R@nrw.social) · 🔁 0 · ❤️ 5 · 💬 1 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Kleiner Zwischenstand zu fully local voice assistant.&lt;br&gt;Ist noch sehr träge, aber wird noch weiter optimiert.&lt;br&gt;&lt;br&gt;Amazon Echo Show 8 mit &lt;a href="https://nrw.social/tags/techo5"&gt;#techo5&lt;/a&gt; &amp;gt;&amp;gt;&lt;br&gt;&lt;a href="https://nrw.social/tags/HomeAssistant"&gt;#HomeAssistant&lt;/a&gt;  voice pipeline &amp;gt;&amp;gt;&lt;br&gt;speaches mit &lt;a href="https://nrw.social/tags/whisper"&gt;#whisper&lt;/a&gt; small für voice (noch auf CPU) &amp;gt;&amp;gt; HA Command model &amp;gt;&amp;gt; &lt;a href="https://nrw.social/tags/strata"&gt;#strata&lt;/a&gt; LLM API mit Qwen3.8FN (RTX 3080 12gb + 90gb RAM + ryzen 5)&lt;br&gt;&lt;br&gt;&lt;a href="https://nrw.social/tags/localai"&gt;#localai&lt;/a&gt; &lt;a href="https://nrw.social/tags/digitalsovereignty"&gt;#digitalsovereignty&lt;/a&gt; &lt;a href="https://nrw.social/tags/nerdistan"&gt;#nerdistan&lt;/a&gt; &lt;a href="https://nrw.social/tags/homelab"&gt;#homelab&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
