@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Thu, 03 Dec 2026 04:21:32 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 05:12:54 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Wed 2026-12-02</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-02</guid>
-<pubDate>Thu, 03 Dec 2026 04:21:32 +0000</pubDate>
+<pubDate>Thu, 03 Dec 2026 05:12:54 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@DecaTec/117717580200082832"&gt;🚀 Neuer Blogpost: Full Open WebUI Stack mit Docker Compose&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;DecaTec (@DecaTec) · 🔁 4 · ❤️ 2 · 💬 0&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;🚀 Neuer Blogpost: Full Open WebUI Stack mit Docker Compose&lt;br&gt;Ein kompletter, &amp;quot;out‑of‑the‑box&amp;quot; KI‑Stack für lokale LLMs mit &lt;a href="https://mastodon.social/tags/Ollama"&gt;#Ollama&lt;/a&gt; inkl. &lt;a href="https://mastodon.social/tags/Traefik"&gt;#Traefik&lt;/a&gt;, &lt;a href="https://mastodon.social/tags/SearXNG"&gt;#SearXNG&lt;/a&gt;, &lt;a href="https://mastodon.social/tags/Tika"&gt;#Tika&lt;/a&gt;, &lt;a href="https://mastodon.social/tags/PostgreSQL"&gt;#PostgreSQL&lt;/a&gt;/#pgvector, &lt;a href="https://mastodon.social/tags/Redis"&gt;#Redis&lt;/a&gt; &amp;amp; Bildgenerierung über &lt;a href="https://mastodon.social/tags/ComfyUI"&gt;#ComfyUI&lt;/a&gt; (optional) – läuft sowohl CPU-only, als auch auf einem GPU-Server.&lt;br&gt;💡 Verwaltung mit nur einem Skript und minimalem Aufwand.&lt;br&gt;&lt;br&gt;➡️ &lt;a href="https://decatec.de/home-server/full-open-webui-stack-mit-docker-compose/"&gt;decatec.de/home-server/full-op…&lt;/a&gt; &lt;br&gt;&lt;br&gt;&lt;a href="https://mastodon.social/tags/OpenSource"&gt;#OpenSource&lt;/a&gt; &lt;a href="https://mastodon.social/tags/KI"&gt;#KI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/DockerCompose"&gt;#DockerCompose&lt;/a&gt; &lt;a href="https://mastodon.social/tags/LLM"&gt;#LLM&lt;/a&gt; &lt;a href="https://mastodon.social/tags/OpenWebUI"&gt;#OpenWebUI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/HomeServer"&gt;#HomeServer&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
