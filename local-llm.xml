@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Sat, 05 Dec 2026 12:16:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 13:47:17 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Fri 2026-12-04</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-04</guid>
-<pubDate>Sat, 05 Dec 2026 12:16:39 +0000</pubDate>
+<pubDate>Sat, 05 Dec 2026 13:47:17 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@yzma_ai/117728162002191570"&gt;Another week, another release! yzma 1.35 for llama.cpp 1.1.1 is available now.&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;yzma (@yzma_ai) · 🔁 3 · ❤️ 3 · 💬 0&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Another week, another release! yzma 1.35 for llama.cpp 1.1.1 is available now.&lt;br&gt;&lt;br&gt;Run 100% local inference in Go using llama.cpp including hardware acceleration, on your own machine or in your browser uing WebAssembly.&lt;br&gt;&lt;br&gt;&lt;a href="https://yzma.ai/"&gt;yzma.ai/&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://mastodon.social/tags/golang"&gt;#golang&lt;/a&gt; &lt;a href="https://mastodon.social/tags/llamacpp"&gt;#llamacpp&lt;/a&gt; &lt;a href="https://mastodon.social/tags/localAI"&gt;#localAI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/browserAI"&gt;#browserAI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/tinygo"&gt;#tinygo&lt;/a&gt; &lt;a href="https://mastodon.social/tags/wasm"&gt;#wasm&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
