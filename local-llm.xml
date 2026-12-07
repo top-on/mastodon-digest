@@ -4,15 +4,15 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Mon, 07 Dec 2026 13:51:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 16:21:33 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Sun 2026-12-06</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-06</guid>
-<pubDate>Mon, 07 Dec 2026 13:51:36 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 16:21:33 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@martinsteiger@chaos.social/117739771949045459"&gt;Neuere KI-Modelle sind nicht zwingend besser:&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Martin Steiger ☘️ (@martinsteiger@chaos.social) · 🔁 6 · ❤️ 5 · 💬 3&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Martin Steiger ☘️ (@martinsteiger@chaos.social) · 🔁 6 · ❤️ 5 · 💬 4&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Neuere KI-Modelle sind nicht zwingend besser:&lt;br&gt;&lt;br&gt;Für die Korrektur unserer Podcast-Transkripte habe ich lokal Qwen3.8 27B und Qwen4 35B-A3B verglichen.&lt;br&gt;&lt;br&gt;Qwen4 verändert 78 statt 45 Prozent der Transkriptabschnitte – bei identischer Wortfehlerrate.&lt;br&gt;&lt;br&gt;Ich bleibe bei Qwen3.8. Ein stehen gebliebenes «also» stört mich weniger als eine verfälschte Aussage.&lt;br&gt;&lt;br&gt;KI-Modelle mit eigenen Daten für den eigenen Anwendungszweck testen lohnt sich!&lt;br&gt;&lt;br&gt;&lt;a href="https://steigerlegal.ch/2026/12/06/vergleich-qwen38-qwen4-podcast-transkript/"&gt;steigerlegal.ch/2026/12/06/ver…&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://chaos.social/tags/KI"&gt;#KI&lt;/a&gt; &lt;a href="https://chaos.social/tags/AI"&gt;#AI&lt;/a&gt; &lt;a href="https://chaos.social/tags/Qwen"&gt;#Qwen&lt;/a&gt; &lt;a href="https://chaos.social/tags/LLM"&gt;#LLM&lt;/a&gt; &lt;a href="https://chaos.social/tags/Podcast"&gt;#Podcast&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;2. &lt;a href="https://mastodon.social/@arsalan_zaidi/117740868113181647"&gt;I used to think GGUF model files were &amp;#x27;safe&amp;#x27; since all they are is weights i.e. …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Arsalan Zaidi (@arsalan_zaidi) · 🔁 2 · ❤️ 1 · 💬 6&lt;/small&gt;&lt;/p&gt;
