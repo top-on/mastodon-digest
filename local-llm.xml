@@ -4,15 +4,15 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Fri, 11 Dec 2026 05:12:45 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 19:51:40 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Thu 2026-12-10</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-10</guid>
-<pubDate>Fri, 11 Dec 2026 05:12:45 +0000</pubDate>
+<pubDate>Fri, 11 Dec 2026 19:51:40 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@codingdeficit/117759716540619347"&gt;Been playing with #unsloth, sending all my code through #qwen to find bugs I might have …&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Coding Deficit (@codingdeficit) · 🔁 1 · ❤️ 3 · 💬 0 · 🖼 3&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Coding Deficit (@codingdeficit) · 🔁 1 · ❤️ 4 · 💬 0 · 🖼 3&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Been playing with &lt;a href="https://mastodon.social/tags/unsloth"&gt;#unsloth&lt;/a&gt;, sending all my code through &lt;a href="https://mastodon.social/tags/qwen"&gt;#qwen&lt;/a&gt; to find bugs I might have missed. Lots of bugs have been found and my &lt;a href="https://mastodon.social/tags/privacy"&gt;#privacy&lt;/a&gt; is respected, no &lt;a href="https://mastodon.social/tags/bigtech"&gt;#bigtech&lt;/a&gt; .&lt;br&gt;&lt;br&gt;The &lt;a href="https://mastodon.social/tags/AI"&gt;#AI&lt;/a&gt; game has completely changed.&lt;br&gt;&lt;br&gt;Pics are some findings that I&amp;#x27;ve confirmed/corrected.&lt;br&gt;&lt;br&gt;&lt;a href="https://mastodon.social/tags/technology"&gt;#technology&lt;/a&gt; &lt;a href="https://mastodon.social/tags/llamacpp"&gt;#llamacpp&lt;/a&gt; &lt;a href="https://mastodon.social/tags/localai"&gt;#localai&lt;/a&gt; &lt;a href="https://mastodon.social/tags/golang"&gt;#golang&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;2. &lt;a href="https://mastodon.social/@Bluedonkey/117763348400456445"&gt;Qwen4 35B running on my two old 3060 12GB GPUs is truly impressive. I have it hooked up …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;John Gordon 📷 (@Bluedonkey) · 🔁 0 · ❤️ 3 · 💬 1&lt;/small&gt;&lt;/p&gt;
