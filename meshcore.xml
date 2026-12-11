@@ -4,8 +4,29 @@
 <title>Meshcore. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #meshcore, ranked by boosts + likes</description>
-<lastBuildDate>Thu, 10 Dec 2026 20:17:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:12:45 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/meshcore.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Meshcore. Mastodon daily top. Thu 2026-12-10</title>
+<link>https://github.com/top-on/mastodon-digest</link>
+<guid isPermaLink="false">daily-meshcore-2026-12-10</guid>
+<pubDate>Fri, 11 Dec 2026 05:12:45 +0000</pubDate>
+<description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@orsinium@fosstodon.org/117761706773939773"&gt;Update on my attempts to join #MeshCore:&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;gram (@orsinium@fosstodon.org) · 🔁 2 · ❤️ 4 · 💬 3&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Update on my attempts to join &lt;a href="https://fosstodon.org/tags/MeshCore"&gt;#MeshCore&lt;/a&gt;:&lt;br&gt;&lt;br&gt;* People on Mastodon are very helpful and that&amp;#x27;s the best place to ask questions about niche hobbies.&lt;br&gt;* It&amp;#x27;s easier to receive messages than to send, so it&amp;#x27;s possible to see what others text but not being able to send any messages.&lt;br&gt;* &amp;quot;Sent&amp;quot; in app doesn&amp;#x27;t mean the message is sent. It means that nobody received it. It should say &amp;quot;Heard N repeats&amp;quot;.&lt;br&gt;* There is a hidden &amp;quot;# test&amp;quot; channel where if you send a message, bots will respond.&lt;br&gt;&lt;br&gt;1/2&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;2. &lt;a href="https://mastodon.social/@Tuftelndotnet@mastodon.radio/117759339214524191"&gt;MeshCore, 24/7. Companion radio up, CoreScope in Docker on the home server. Modest LoRa …&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;N5FY Tuftelndotnet (@Tuftelndotnet@mastodon.radio) · 🔁 1 · ❤️ 5 · 💬 2 · 🖼 1&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;MeshCore, 24/7. Companion radio up, CoreScope in Docker on the home server. Modest LoRa setup, well-connected station: 815 nodes in view, ~30 packets/min across north Georgia and beyond. No cell, no internet — just neighbors relaying neighbors. — N5FY &lt;a href="https://mastodon.radio/tags/MeshCore"&gt;#MeshCore&lt;/a&gt; &lt;a href="https://mastodon.radio/tags/LoRa"&gt;#LoRa&lt;/a&gt; &lt;a href="https://mastodon.radio/tags/HamRadio"&gt;#HamRadio&lt;/a&gt; &lt;a href="https://mastodon.radio/tags/OffGridComms"&gt;#OffGridComms&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;3. &lt;a href="https://mastodon.social/@fdlamotte@mamot.fr/117763717509263850"&gt;After more than 18 month, here is a new blogpost about meshcore-cli ...&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;fdlamotte (@fdlamotte@mamot.fr) · 🔁 3 · ❤️ 0 · 💬 0&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;After more than 18 month, here is a new blogpost about meshcore-cli ...&lt;br&gt;&lt;br&gt;&lt;a href="https://blog.meshcore.io/2026/12/10/meshcore-cli"&gt;blog.meshcore.io/2026/12/10/me…&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://mamot.fr/tags/meshcore"&gt;#meshcore&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;4. &lt;a href="https://mastodon.social/@per_sonne@ciberlandia.pt/117761740168034663"&gt;What&amp;#x27;s the difference between Meshcore and Meshtastic?...&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;Personne (@per_sonne@ciberlandia.pt) · 🔁 3 · ❤️ 0 · 💬 0&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;What&amp;#x27;s the difference between Meshcore and Meshtastic?...&lt;br&gt;&lt;a href="https://ciberlandia.pt/tags/mesh"&gt;#mesh&lt;/a&gt; &lt;a href="https://ciberlandia.pt/tags/meshcore"&gt;#meshcore&lt;/a&gt; &lt;a href="https://ciberlandia.pt/tags/meshtastic"&gt;#meshtastic&lt;/a&gt; &lt;a href="https://ciberlandia.pt/tags/lora"&gt;#lora&lt;/a&gt; &lt;a href="https://ciberlandia.pt/tags/868Mhz"&gt;#868Mhz&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;5. &lt;a href="https://mastodon.social/@neilvandyke/117761293241849186"&gt;One of the cool #MeshCore maps is map.newenglandme.sh/map .&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;Neil Van Dyke (@neilvandyke) · 🔁 0 · ❤️ 1 · 💬 1 · 🖼 1&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;One of the cool &lt;a href="https://mastodon.social/tags/MeshCore"&gt;#MeshCore&lt;/a&gt; maps is &lt;a href="https://map.newenglandme.sh/map"&gt;map.newenglandme.sh/map&lt;/a&gt; .&lt;br&gt;&lt;br&gt;Locally in &lt;a href="https://mastodon.social/tags/CambridgeMA"&gt;#CambridgeMA&lt;/a&gt;, the repeaters in Harvard Square and City Hall have disappeared recently.&lt;br&gt;&lt;br&gt;My new window repeater is showing up well, but not a lot of traffic flowing through it.&lt;br&gt;&lt;br&gt;&amp;quot;ARL - ParkCircle&amp;quot; looks like a de facto hub workhorse.&lt;/p&gt;&lt;/details&gt;</description>
+</item>
 <item>
 <title>Meshcore. Mastodon daily top. Wed 2026-12-09</title>
 <link>https://github.com/top-on/mastodon-digest</link>
