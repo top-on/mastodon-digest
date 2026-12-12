@@ -4,8 +4,26 @@
 <title>Meshcore. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #meshcore, ranked by boosts + likes</description>
-<lastBuildDate>Fri, 11 Dec 2026 21:28:55 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 05:12:55 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/meshcore.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Meshcore. Mastodon daily top. Fri 2026-12-11</title>
+<link>https://github.com/top-on/mastodon-digest</link>
+<guid isPermaLink="false">daily-meshcore-2026-12-11</guid>
+<pubDate>Sat, 12 Dec 2026 05:12:55 +0000</pubDate>
+<description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@nullagent@partyon.xyz/117770323433971438"&gt;Once you take a peak at worldwide LoRa chatter, it&amp;#x27;s pretty easy to see how much mesh …&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;nullagent (@nullagent@partyon.xyz) · 🔁 10 · ❤️ 7 · 💬 1&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Once you take a peak at worldwide LoRa chatter, it&amp;#x27;s pretty easy to see how much mesh communities love weather stations. &lt;br&gt;&lt;br&gt;So I built a way to see all of the mesh weather reports around the globe at a glance!&lt;br&gt;&lt;br&gt;&lt;a href="https://rfparty.xyz/weather"&gt;rfparty.xyz/weather&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://partyon.xyz/@rfparty"&gt;@rfparty&lt;/a&gt; &lt;br&gt;&lt;br&gt;&lt;a href="https://partyon.xyz/tags/WX"&gt;#WX&lt;/a&gt; &lt;a href="https://partyon.xyz/tags/Meshtastic"&gt;#Meshtastic&lt;/a&gt; &lt;a href="https://partyon.xyz/tags/LoRa"&gt;#LoRa&lt;/a&gt; &lt;a href="https://partyon.xyz/tags/MeshCore"&gt;#MeshCore&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;2. &lt;a href="https://mastodon.social/@unixtippse@mastodon.online/117766860037179368"&gt;😎 Die #Sonne scheint, die Akkus laden! Ich habe ja Repeater mit 1x 18650 und das hier ist …&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;Martin Schmitt (@unixtippse@mastodon.online) · 🔁 1 · ❤️ 3 · 💬 0&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;CW: CW Stationstagebuch Meshcore&lt;/summary&gt;&lt;p&gt;😎 Die &lt;a href="https://mastodon.online/tags/Sonne"&gt;#Sonne&lt;/a&gt; scheint, die Akkus laden! Ich habe ja Repeater mit 1x 18650 und das hier ist der eine Akku, der die komplette Dunkelflaute bei unter 0 Grad ohne Ausfall durchgezogen hat!!! &lt;a href="https://www.reichelt.de/de/de/shop/produkt/industriezelle_li-ion_18650_3_6_v_3500_mah_button_top-257714"&gt;reichelt.de/de/de/shop/produkt…&lt;/a&gt;&lt;br&gt;&lt;br&gt;💡 Glaub ich hab verstanden, warum sich mehrere Hops entfernte &lt;a href="https://mastodon.online/tags/Meshcore"&gt;#Meshcore&lt;/a&gt;-Repeater selbst mit manuell gesetztem stabilem Pfad nicht zuverlässig administrieren lassen, und es ist nicht schön, aber konzeptionell in der Firmware lösbar: &lt;a href="https://meshies.de/playground:mschmitt:repeater-trouble"&gt;meshies.de/playground:mschmitt…&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;3. &lt;a href="https://mastodon.social/@BevsDad@lemmy.ca/117768270318540594"&gt;Wadamesh actually made my T-Deck usable!&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;Bev&amp;#x27;s Dad (@BevsDad@lemmy.ca) · 🔁 1 · ❤️ 0 · 💬 0&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Wadamesh actually made my T-Deck usable!&lt;br&gt;&lt;br&gt;&lt;a href="https://lemmy.ca/post/75165695"&gt;lemmy.ca/post/75165695&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
+&lt;h3&gt;4. &lt;a href="https://mastodon.social/@tommyhp/117768173955326074"&gt;Som en del af mit “totalberedskab” har jeg kigget på forskellige løsninger til …&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;small&gt;Tommy Poulsen (@tommyhp) · 🔁 0 · ❤️ 1 · 💬 1 · 🖼 1&lt;/small&gt;&lt;/p&gt;
+&lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Som en del af mit “totalberedskab” har jeg kigget på forskellige løsninger til nød-kommunikation med min familie i KBH bl.a satellit. De fleste løsninger kræver abonnementer og er dyre at have liggende til formået. For et par uger siden faldt jeg over Meshcore og har nu prøvet det af i en uges tid. Barren for at komme i gang er lav – både prismæssigt og teknisk kunnen. Det er tænkt som en off-grid løsning og kræver ikke internet eller mobildata for at kunne bruges.&lt;br&gt;&lt;a href="https://mastodon.social/tags/meshcore"&gt;#meshcore&lt;/a&gt; &lt;a href="https://mastodon.social/tags/beredskab"&gt;#beredskab&lt;/a&gt; &lt;a href="https://mastodon.social/tags/danmark"&gt;#danmark&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;</description>
+</item>
 <item>
 <title>Meshcore. Mastodon daily top. Thu 2026-12-10</title>
 <link>https://github.com/top-on/mastodon-digest</link>
