@@ -4,21 +4,21 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Tue, 15 Dec 2026 05:12:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:29:03 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Mon 2026-12-14</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-14</guid>
-<pubDate>Tue, 15 Dec 2026 05:12:47 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 23:29:03 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@benroyce/117787042933036170"&gt;@davep @n1xnx @ejner&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;⏩︎VOTE⏪︎ ᶜʸⁿⁱᶜⁱˢᵐ⁼ᵃᶜᶜᵉᵖᵗᵃⁿᶜᵉ (Ben Royce) (@benroyce) · 🔁 3 · ❤️ 8 · 💬 1&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;⏩︎VOTE⏪︎ ᶜʸⁿⁱᶜⁱˢᵐ⁼ᵃᶜᶜᵉᵖᵗᵃⁿᶜᵉ (Ben Royce) (@benroyce) · 🔁 4 · ❤️ 9 · 💬 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;&lt;a href="https://infosec.exchange/@davep"&gt;@davep&lt;/a&gt; &lt;a href="https://tilde.zone/@n1xnx"&gt;@n1xnx&lt;/a&gt; &lt;a href="https://mastodon.social/@ejner"&gt;@ejner&lt;/a&gt; &lt;br&gt;&lt;br&gt;excellent point&lt;br&gt;&lt;br&gt;i believe i read &lt;a href="https://mastodon.social/tags/china"&gt;#china&lt;/a&gt;&amp;#x27;s &lt;a href="https://mastodon.social/tags/AI"&gt;#AI&lt;/a&gt; stock market crash a month or two ago was for many reasons, but realizations that &lt;a href="https://mastodon.social/tags/localAI"&gt;#localAI&lt;/a&gt; was a serious threat figured into it&lt;br&gt;&lt;br&gt;so, in our disgust for AI, let us embrace local AI in our desire to kill the &lt;a href="https://mastodon.social/tags/techbro"&gt;#techbro&lt;/a&gt; &lt;a href="https://mastodon.social/tags/dystopia"&gt;#dystopia&lt;/a&gt; machines&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;2. &lt;a href="https://mastodon.social/@arn_c0de/117785486821370977"&gt;CrawlLama, a local AI research agent on Ollama, got a friendlier CLI: slash-command …&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;arn-c0de (@arn_c0de) · 🔁 1 · ❤️ 3 · 💬 0 · 🖼 1&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;arn-c0de (@arn_c0de) · 🔁 1 · ❤️ 4 · 💬 0 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;CrawlLama, a local AI research agent on Ollama, got a friendlier CLI: slash-command completion with hints, a new /model command and /help &amp;lt;command&amp;gt; for details on any of them.&lt;br&gt;&lt;br&gt;&lt;a href="https://arn-c0de.de/projects/crawllama/"&gt;arn-c0de.de/projects/crawllama/&lt;/a&gt; &lt;a href="https://mastodon.social/tags/ollama"&gt;#ollama&lt;/a&gt; &lt;a href="https://mastodon.social/tags/selfhosted"&gt;#selfhosted&lt;/a&gt; &lt;a href="https://mastodon.social/tags/opensource"&gt;#opensource&lt;/a&gt; &lt;a href="https://mastodon.social/tags/localllm"&gt;#localllm&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;3. &lt;a href="https://mastodon.social/@zachary@social.devwithzachary.com/117785738062344598"&gt;TrashCanAI Part 2 is live! Testing your top suggestions on the £200 2013 Mac Pro on Linux:&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Zachary Powell 🥑 (@zachary@social.devwithzachary.com) · 🔁 3 · ❤️ 0 · 💬 0&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Zachary Powell 🥑 (@zachary@social.devwithzachary.com) · 🔁 3 · ❤️ 1 · 💬 0&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;TrashCanAI Part 2 is live! Testing your top suggestions on the £200 2013 Mac Pro on Linux:&lt;br&gt;&lt;br&gt;- Dual-D500 Tensor Splitting (-sm tensor)&lt;br&gt;- MoEs in 64GB RAM: Gemma 4 26B-A4B, Qwen 3.6 &amp;amp; Qwen 4 35B-A3B&lt;br&gt;- Qwen 3.5, Gemma 4 E2B/E4B (CPU lookup offload), Ternary Bonsai 2 9B &amp;amp; Maple Preview 20B&lt;br&gt;- Thinking ON vs OFF + Thermal Stress&lt;br&gt;&lt;br&gt;YouTube: &lt;a href="https://youtu.be/Co8KQGkAZBc"&gt;youtu.be/Co8KQGkAZBc&lt;/a&gt;&lt;br&gt;Ad-free PeerTube: &lt;a href="https://tube.devwithzachary.com/w/b5x1WMJfBfCpdWRRASkV17"&gt;tube.devwithzachary.com/w/b5x1…&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://social.devwithzachary.com/tags/Linux"&gt;#Linux&lt;/a&gt; &lt;a href="https://social.devwithzachary.com/tags/MacPro"&gt;#MacPro&lt;/a&gt; &lt;a href="https://social.devwithzachary.com/tags/LocalAI"&gt;#LocalAI&lt;/a&gt; &lt;a href="https://social.devwithzachary.com/tags/SelfHosted"&gt;#SelfHosted&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;4. &lt;a href="https://mastodon.social/@zachary@tube.devwithzachary.com/117785772398085084"&gt;Can My £200 Trash Can Mac Pro Run YOUR Suggested Local AI Models in 2026? (Linux Part 2)&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;DevWithZachary (@zachary@tube.devwithzachary.com) · 🔁 2 · ❤️ 0 · 💬 0&lt;/small&gt;&lt;/p&gt;
