@@ -1,5 +1,12 @@
 [
  {
+  "guid": "daily-meshcore-2026-12-15",
+  "title": "Meshcore. Mastodon daily top. Tue 2026-12-15",
+  "link": "https://github.com/top-on/mastodon-digest",
+  "pubDate": "Wed, 16 Dec 2026 00:46:40 +0000",
+  "html": "<h3>1. <a href=\"https://mastodon.social/@selea@social.linux.pizza/117791037011094814\">Swedish Meshcore network is starting to get quite big (big as in area)</a></h3>\n<p><small>:debian: 𝕤𝕖𝕝𝕖𝕒 🌨️ (@selea@social.linux.pizza) · 🔁 15 · ❤️ 34 · 💬 5 · 🖼 1</small></p>\n<details><summary>Show post</summary><p>Swedish Meshcore network is starting to get quite big (big as in area)<br><a href=\"https://social.linux.pizza/tags/meshcore\">#meshcore</a> <a href=\"https://social.linux.pizza/tags/sweden\">#sweden</a> <a href=\"https://social.linux.pizza/tags/meshcoreSE\">#meshcoreSE</a></p></details>\n<h3>2. <a href=\"https://mastodon.social/@djh@chaos.social/117791933568937602\">Clock drift with #MeshCore repeaters is a bit of a pain. I&#x27;m running two solar repeaters …</a></h3>\n<p><small>Daniel (@djh@chaos.social) · 🔁 1 · ❤️ 5 · 💬 3</small></p>\n<details><summary>Show post</summary><p>Clock drift with <a href=\"https://chaos.social/tags/MeshCore\">#MeshCore</a> repeaters is a bit of a pain. I&#x27;m running two solar repeaters and both show clock drift. One of them gets out of sync by multiple hours every 4-6 weeks 🔋⛅<br><br>Adding a RTC module is inconvenient, a GPS module just for time is expensive and power hungry.<br><br>Adverts have a sender timestamp: We can estimate the time based on adverts and do some aggregation and filtering and weighting companions higher as they&#x27;re most likely connected to a phone/laptop 🦧💡<br><br>Clock drift solved 👀</p></details>\n<h3>3. <a href=\"https://mastodon.social/@norbert@pader.social/117792561355377750\">25 hops von Meschede nach Paderborn</a></h3>\n<p><small>Norbert (@norbert@pader.social) · 🔁 0 · ❤️ 0 · 💬 1 · 🖼 1</small></p>\n<details><summary>Show post</summary><p>25 hops von Meschede nach Paderborn<br>war nicht ganz der direkte Weg 😂<br><a href=\"https://troet.pader.social/tags/meshcore\">#meshcore</a> <a href=\"https://troet.pader.social/tags/paderborn\">#paderborn</a></p></details>"
+ },
+ {
   "guid": "daily-meshcore-2026-12-14",
   "title": "Meshcore. Mastodon daily top. Mon 2026-12-14",
   "link": "https://github.com/top-on/mastodon-digest",
