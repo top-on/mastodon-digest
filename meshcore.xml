@@ -4,18 +4,18 @@
 <title>Meshcore. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #meshcore, ranked by boosts + likes</description>
-<lastBuildDate>Wed, 16 Dec 2026 05:12:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:37:37 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/meshcore.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Meshcore. Mastodon daily top. Tue 2026-12-15</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-meshcore-2026-12-15</guid>
-<pubDate>Wed, 16 Dec 2026 05:12:55 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 14:37:37 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@selea@social.linux.pizza/117791037011094814"&gt;Swedish Meshcore network is starting to get quite big (big as in area)&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;:debian: 𝕤𝕖𝕝𝕖𝕒 🌨️ (@selea@social.linux.pizza) · 🔁 15 · ❤️ 34 · 💬 5 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Swedish Meshcore network is starting to get quite big (big as in area)&lt;br&gt;&lt;a href="https://social.linux.pizza/tags/meshcore"&gt;#meshcore&lt;/a&gt; &lt;a href="https://social.linux.pizza/tags/sweden"&gt;#sweden&lt;/a&gt; &lt;a href="https://social.linux.pizza/tags/meshcoreSE"&gt;#meshcoreSE&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;2. &lt;a href="https://mastodon.social/@djh@chaos.social/117791933568937602"&gt;Clock drift with #MeshCore repeaters is a bit of a pain. I&amp;#x27;m running two solar repeaters …&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Daniel (@djh@chaos.social) · 🔁 1 · ❤️ 5 · 💬 3&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Daniel (@djh@chaos.social) · 🔁 1 · ❤️ 5 · 💬 4&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Clock drift with &lt;a href="https://chaos.social/tags/MeshCore"&gt;#MeshCore&lt;/a&gt; repeaters is a bit of a pain. I&amp;#x27;m running two solar repeaters and both show clock drift. One of them gets out of sync by multiple hours every 4-6 weeks 🔋⛅&lt;br&gt;&lt;br&gt;Adding a RTC module is inconvenient, a GPS module just for time is expensive and power hungry.&lt;br&gt;&lt;br&gt;Adverts have a sender timestamp: We can estimate the time based on adverts and do some aggregation and filtering and weighting companions higher as they&amp;#x27;re most likely connected to a phone/laptop 🦧💡&lt;br&gt;&lt;br&gt;Clock drift solved 👀&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;3. &lt;a href="https://mastodon.social/@norbert@pader.social/117792561355377750"&gt;25 hops von Meschede nach Paderborn&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Norbert (@norbert@pader.social) · 🔁 0 · ❤️ 1 · 💬 1 · 🖼 1&lt;/small&gt;&lt;/p&gt;
