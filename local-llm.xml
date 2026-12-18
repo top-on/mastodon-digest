@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Fri, 18 Dec 2026 09:51:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:49:33 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Thu 2026-12-17</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-17</guid>
-<pubDate>Fri, 18 Dec 2026 09:51:47 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 10:49:33 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@nickbearded/117804021201298946"&gt;I gave Qwen3.6-35B-A3B-UD-Q4_K_M a simple prompt explaining what a Tangram is.&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;nickbearded (@nickbearded) · 🔁 1 · ❤️ 7 · 💬 0 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;I gave Qwen3.6-35B-A3B-UD-Q4_K_M a simple prompt explaining what a Tangram is.&lt;br&gt;&lt;br&gt;Running locally on my laptop (RTX 3060, 6GB VRAM), it researched the puzzle, worked out the geometry, wrote the OpenSCAD code, checked its work and exported STL files: assembled puzzle, separate set and every individual piece.&lt;br&gt;&lt;br&gt;Over 100K tokens. No cloud. No hallucinations.  🤯&lt;br&gt;&lt;br&gt;&lt;a href="https://mastodon.social/tags/LocalAI"&gt;#LocalAI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/Qwen"&gt;#Qwen&lt;/a&gt; &lt;a href="https://mastodon.social/tags/OpenSCAD"&gt;#OpenSCAD&lt;/a&gt; &lt;a href="https://mastodon.social/tags/3DPrinting"&gt;#3DPrinting&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
