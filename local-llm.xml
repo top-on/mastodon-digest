@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Mon, 21 Dec 2026 05:12:43 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:54:37 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Sun 2026-12-20</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-20</guid>
-<pubDate>Mon, 21 Dec 2026 05:12:43 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 10:54:37 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@buggavin/117819054916013435"&gt;Two 7k+ star GitHub repos this month (`linger` &amp;amp; `all-uncensored-ai`) show the same …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Gavin · AI Solo Dev (@buggavin) · 🔁 2 · ❤️ 4 · 💬 0 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Two 7k+ star GitHub repos this month (`linger` &amp;amp; `all-uncensored-ai`) show the same solo-dev shift:&lt;br&gt;&lt;br&gt;Move repetitive voice, embedding &amp;amp; background agent loops onto $0 local hardware—save paid cloud APIs strictly for hard reasoning.&lt;br&gt;&lt;br&gt;Zero runaway bills. &lt;a href="https://mastodon.social/tags/localai"&gt;#localai&lt;/a&gt; &lt;a href="https://mastodon.social/tags/indiedev"&gt;#indiedev&lt;/a&gt; &lt;a href="https://mastodon.social/tags/LocalFirst"&gt;#LocalFirst&lt;/a&gt; &lt;a href="https://mastodon.social/tags/OpenSource"&gt;#OpenSource&lt;/a&gt; &lt;a href="https://mastodon.social/tags/ClaudeCode"&gt;#ClaudeCode&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
@@ -21,7 +21,7 @@
 &lt;p&gt;&lt;small&gt;𝙹𝚘𝚑𝚊𝚗 (@johan@infosec.space) · 🔁 2 · ❤️ 2 · 💬 1 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;&lt;a href="https://infosec.space/tags/%D0%B2%D0%B4%D0%BE%D0%B3%D0%BE%D0%BD%D0%BA%D1%83"&gt;#вдогонку&lt;/a&gt; &lt;a href="https://infosec.space/tags/%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE"&gt;#видео&lt;/a&gt; &lt;a href="https://infosec.space/tags/video"&gt;#video&lt;/a&gt; &lt;a href="https://infosec.space/tags/AIArt"&gt;#AIArt&lt;/a&gt; &lt;a href="https://infosec.space/tags/Qwen"&gt;#Qwen&lt;/a&gt; &lt;br&gt;&lt;br&gt;Нифига не каноничноЪ. Видимо, первоисточник она не смотрела...&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;4. &lt;a href="https://mastodon.social/@nickbearded/117819888036263077"&gt;From 2D to 3D, then straight to 3D printing!&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;nickbearded (@nickbearded) · 🔁 0 · ❤️ 3 · 💬 4 · 🖼 3&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;nickbearded (@nickbearded) · 🔁 0 · ❤️ 4 · 💬 4 · 🖼 3&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;From 2D to 3D, then straight to 3D printing!&lt;br&gt;&lt;br&gt;I gave my local Qwen3.6 a DXF drawing and asked it to understand what it is, analyze the geometry, build a parametric OpenSCAD model, export STL for OrcaSlicer.&lt;br&gt;&lt;br&gt;One task, about 60k tokens, three steps. It actually worked!&lt;br&gt;&lt;br&gt;Local AI meets CAD automation. 🤖&lt;br&gt;&lt;br&gt;&lt;a href="https://mastodon.social/tags/Qwen"&gt;#Qwen&lt;/a&gt; &lt;a href="https://mastodon.social/tags/AI"&gt;#AI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/OpenSCAD"&gt;#OpenSCAD&lt;/a&gt; &lt;a href="https://mastodon.social/tags/CAD"&gt;#CAD&lt;/a&gt; &lt;a href="https://mastodon.social/tags/3DPrinting"&gt;#3DPrinting&lt;/a&gt; &lt;a href="https://mastodon.social/tags/LocalAI"&gt;#LocalAI&lt;/a&gt; &lt;a href="https://mastodon.social/tags/Makers"&gt;#Makers&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;5. &lt;a href="https://mastodon.social/@mrlarodos@social.tchncs.de/117819526869310845"&gt;Dotty und ich arbeiten immer noch fleißig an einer Version vom Dotty-KI-Framework, die …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;MrLarodos (@mrlarodos@social.tchncs.de) · 🔁 2 · ❤️ 0 · 💬 0 · 🖼 1&lt;/small&gt;&lt;/p&gt;
