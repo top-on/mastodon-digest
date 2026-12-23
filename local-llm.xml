@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Wed, 23 Dec 2026 10:29:21 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 11:51:34 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Tue 2026-12-22</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-22</guid>
-<pubDate>Wed, 23 Dec 2026 10:29:21 +0000</pubDate>
+<pubDate>Wed, 23 Dec 2026 11:51:34 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@arn_c0de/117830103958363495"&gt;Optional Tor mode in CrawlLama, my local research agent: crawling, search and OSINT can …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;arn-c0de (@arn_c0de) · 🔁 2 · ❤️ 4 · 💬 2 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Optional Tor mode in CrawlLama, my local research agent: crawling, search and OSINT can run through a Tor SOCKS5 proxy. With it enabled, a startup check aborts if Tor isn&amp;#x27;t reachable, and DNS lookups don&amp;#x27;t leak. Use it only on your own systems. &lt;a href="https://arn-c0de.de/projects/crawllama/"&gt;arn-c0de.de/projects/crawllama/&lt;/a&gt; &lt;a href="https://mastodon.social/tags/privacy"&gt;#privacy&lt;/a&gt; &lt;a href="https://mastodon.social/tags/Tor"&gt;#Tor&lt;/a&gt; &lt;a href="https://mastodon.social/tags/LocalLLM"&gt;#LocalLLM&lt;/a&gt; &lt;a href="https://mastodon.social/tags/ollama"&gt;#ollama&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
