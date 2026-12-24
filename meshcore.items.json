@@ -1,5 +1,12 @@
 [
  {
+  "guid": "daily-meshcore-2026-12-23",
+  "title": "Meshcore. Mastodon daily top. Wed 2026-12-23",
+  "link": "https://github.com/top-on/mastodon-digest",
+  "pubDate": "Thu, 24 Dec 2026 05:12:44 +0000",
+  "html": "<h3>1. <a href=\"https://mastodon.social/@karsbehr@m.k-behrens.de/117835366970303789\">@ex Stellt eigentlich auf dem #40c3 jemand ein paar #meshcore #Repeater auf?</a></h3>\n<p><small>K@rsten :verified_gay: (@karsbehr@m.k-behrens.de) · 🔁 1 · ❤️ 1 · 💬 3</small></p>\n<details><summary>Show post</summary><p><a href=\"https://chaos.social/@ex\">@ex</a> Stellt eigentlich auf dem <a href=\"https://m.k-behrens.de/tags/40c3\">#40c3</a> jemand ein paar <a href=\"https://m.k-behrens.de/tags/meshcore\">#meshcore</a> <a href=\"https://m.k-behrens.de/tags/Repeater\">#Repeater</a> auf?</p></details>\n<h3>2. <a href=\"https://mastodon.social/@meshcore_kiel@norden.social/117838078357022741\">Nach weiteren Zwischentest und den Ergebnissen aus Hamburg zu SF7 bestätigen sich die …</a></h3>\n<p><small>Meshcore Kiel (@meshcore_kiel@norden.social) · 🔁 0 · ❤️ 0 · 💬 1</small></p>\n<details><summary>Show post</summary><p>Nach weiteren Zwischentest und den Ergebnissen aus Hamburg zu SF7 bestätigen sich die rechnerischen und realen Verbindungen.<br>Verbindungen kleiner als -7db werden wegfallen und durch die geringere Paketgröße werden Verbindungen bei gleichem Traffic leicht besser. (wegen weniger Kollisionen)<br><br>Somit bestädigen sich die Daten und der Umstelltermin am 31.12 ab 12 Uhr (wegen reboot bei Sonnenschein) <br>1/x<br><a href=\"https://norden.social/tags/meshcore\">#meshcore</a> <a href=\"https://norden.social/tags/kiel\">#kiel</a> <a href=\"https://norden.social/tags/sf7\">#sf7</a></p></details>"
+ },
+ {
   "guid": "daily-meshcore-2026-12-22",
   "title": "Meshcore. Mastodon daily top. Tue 2026-12-22",
   "link": "https://github.com/top-on/mastodon-digest",
