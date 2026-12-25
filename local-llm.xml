@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Fri, 25 Dec 2026 10:50:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 11:48:53 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Thu 2026-12-24</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-24</guid>
-<pubDate>Fri, 25 Dec 2026 10:50:46 +0000</pubDate>
+<pubDate>Fri, 25 Dec 2026 11:48:53 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@jriou@hachyderm.io/117840657632327532"&gt;I&amp;#x27;ve been setting up a local AI stack in my homelab lately, trying to reproduce the …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Julien Riou (@jriou@hachyderm.io) · 🔁 2 · ❤️ 4 · 💬 3&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;CW: AI in my homelab&lt;/summary&gt;&lt;p&gt;I&amp;#x27;ve been setting up a local AI stack in my homelab lately, trying to reproduce the Claude Code experience at home.&lt;br&gt;&lt;br&gt;I&amp;#x27;ve started to set up mistral:7b with ollama on a single RTX 3060 Ti and opencode but the model wasn&amp;#x27;t designed for coding. So I used qwen3:8b and the answers were much better.&lt;br&gt;&lt;br&gt;Then I remounted an &amp;quot;old&amp;quot; rig with 4 RTX 3090 for enterprise grade workloads just to see how it goes. First, I reproduced the same stack but used qwen3:14b. Answers were much faster while still looking good.&lt;br&gt;&lt;br&gt;Then  I cloned my private Ansible repository that manages my homelab and asked to create a vLLM role to use a larger model that can be spread across all the GPUs. Things got worse at that point.&lt;br&gt;&lt;br&gt;The role was looking pretty bad. No FQCN, multiple components in the same role (vllm, opencode). It tried to configure opencode with yaml because most of the other configuration files were yaml. It broke the existing code that worked. So I have updated my AGENTS.md with what I use for Claude, with little modifications to match my private use. Not better.&lt;br&gt;&lt;br&gt;I hope this is the fault of the model and not the setup. Next try will be next week with Llama-3-70B.&lt;br&gt;&lt;br&gt;&lt;a href="https://hachyderm.io/tags/ai"&gt;#ai&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/selfhosting"&gt;#selfhosting&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/homelab"&gt;#homelab&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/ollama"&gt;#ollama&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/vllm"&gt;#vllm&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/opencode"&gt;#opencode&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/claude"&gt;#claude&lt;/a&gt; &lt;a href="https://hachyderm.io/tags/ansible"&gt;#ansible&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
