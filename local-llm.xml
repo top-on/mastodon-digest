@@ -4,13 +4,13 @@
 <title>Local LLMs. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #LocalLLM, #LocalLLMs, #Ollama, #llamacpp, #LocalAI, #inkling2mini, #qwen, ranked by boosts + likes</description>
-<lastBuildDate>Wed, 30 Dec 2026 05:12:40 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 10:57:09 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/local-llm.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Local LLMs. Mastodon daily top. Tue 2026-12-29</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-local-llm-2026-12-29</guid>
-<pubDate>Wed, 30 Dec 2026 05:12:40 +0000</pubDate>
+<pubDate>Wed, 30 Dec 2026 10:57:09 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@Dragone2@mastodon.uno/117870101435863041"&gt;Il pacchetto standard di #Qwen 4 per #Ollama pesa 37 GB. Ma non ti serve una workstation …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Dragone2 :linuxmint: (@Dragone2@mastodon.uno) · 🔁 2 · ❤️ 0 · 💬 0&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Il pacchetto standard di &lt;a href="https://mastodon.uno/tags/Qwen"&gt;#Qwen&lt;/a&gt; 4 per &lt;a href="https://mastodon.uno/tags/Ollama"&gt;#Ollama&lt;/a&gt; pesa 37 GB. Ma non ti serve una workstation per iniziare a usare l’AI in locale. 💻&lt;br&gt;&lt;br&gt;Quale modello conviene provare con 16 GB di RAM? E se hai una GPU da 24 GB, meglio &lt;a href="https://mastodon.uno/tags/Inkling"&gt;#Inkling&lt;/a&gt; 2 Mini o Qwen3.8?&lt;br&gt;&lt;br&gt;Nella guida di fine 2026 trovi una tabella per scegliere in base al tuo hardware, con i comandi Ollama e le differenze rispetto a LM Studio, con i principali LLM consigliati.&lt;br&gt;&lt;br&gt;&lt;a href="https://www.risposteinformatiche.it/migliori-modelli-llm-locali-2026-ollama-lm-studio/"&gt;risposteinformatiche.it/miglio…&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://diggita.com/c/opensource"&gt;@opensource&lt;/a&gt; &lt;br&gt;&lt;br&gt;&lt;a href="https://mastodon.uno/tags/AI"&gt;#AI&lt;/a&gt; &lt;a href="https://mastodon.uno/tags/LMStudio"&gt;#LMStudio&lt;/a&gt; &lt;a href="https://mastodon.uno/tags/LLM"&gt;#LLM&lt;/a&gt; &lt;a href="https://mastodon.uno/tags/SelfHosted"&gt;#SelfHosted&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
