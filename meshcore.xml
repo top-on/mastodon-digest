@@ -4,13 +4,13 @@
 <title>Meshcore. Mastodon daily top</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <description>Top 10 Mastodon posts per day for #meshcore, ranked by boosts + likes</description>
-<lastBuildDate>Sat, 02 Jan 2027 10:37:17 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 11:46:39 +0000</lastBuildDate>
 <atom:link href="https://raw.githubusercontent.com/top-on/mastodon-digest/main/meshcore.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Meshcore. Mastodon daily top. Fri 2027-01-01</title>
 <link>https://github.com/top-on/mastodon-digest</link>
 <guid isPermaLink="false">daily-meshcore-2027-01-01</guid>
-<pubDate>Sat, 02 Jan 2027 10:37:17 +0000</pubDate>
+<pubDate>Sat, 02 Jan 2027 11:46:39 +0000</pubDate>
 <description>&lt;h3&gt;1. &lt;a href="https://mastodon.social/@Hawk1291@fosstodon.org/117884213628864776"&gt;Homebrew Meshcore repeater.&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Hawk1291 (@Hawk1291@fosstodon.org) · 🔁 8 · ❤️ 36 · 💬 2 · 🖼 1&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Homebrew Meshcore repeater.&lt;br&gt;10000mAh battery, TP4056, Heltec V3, Alfa 915 antenna, and a 5V 10A solar panel. Going up at 30&amp;#x27; on top of the radio mast.&lt;br&gt;&lt;br&gt;&lt;a href="https://fosstodon.org/tags/Meshcore"&gt;#Meshcore&lt;/a&gt; &lt;a href="https://fosstodon.org/tags/Meshtastic"&gt;#Meshtastic&lt;/a&gt; &lt;a href="https://fosstodon.org/tags/LoRa"&gt;#LoRa&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
@@ -18,7 +18,7 @@
 &lt;p&gt;&lt;small&gt;Freifunk Neanderland (@neanderfunk@nrw.social) · 🔁 8 · ❤️ 11 · 💬 1 · 🖼 2&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Am Mast der alten Satellitenschüssel auf dem &lt;a href="https://nrw.social/tags/WIRhaus"&gt;#WIRhaus&lt;/a&gt;  in &lt;a href="https://nrw.social/tags/W%C3%BClfrath"&gt;#Wülfrath&lt;/a&gt; sitzt seit Ende Dezember auch eine Antenne für &lt;a href="https://nrw.social/tags/MeshCore"&gt;#MeshCore&lt;/a&gt;. Die Schüssel wird nicht mehr gebraucht, der Mast schon.&lt;br&gt;&lt;br&gt;Der Repeater dazu hängt im 3D-gedruckten Gehäuse unterm Dach und heißt DE-WLF-FFNEF-WIR-R.&lt;br&gt;&lt;br&gt;Wir nutzen die üblichen Settings: 869,618 MHz, Bandbreite 62,5 kHz, SF8, CR8.&lt;br&gt;&lt;br&gt;Hört Ihr ihn? Dann schreibt uns gern, von wo.&lt;br&gt;&lt;br&gt;&lt;a href="https://nrw.social/tags/Freifunk"&gt;#Freifunk&lt;/a&gt; &lt;a href="https://nrw.social/tags/Neanderfunk"&gt;#Neanderfunk&lt;/a&gt; &lt;a href="https://nrw.social/tags/Hackspace"&gt;#Hackspace&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;3. &lt;a href="https://mastodon.social/@littlealex@infosec.exchange/117888113151158190"&gt;Für mich eines der spannendsten Ergebnisse auf dem #40c3 war die Nutzung von Meshtastic. …&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;LittleAlex 🇺🇦🇮🇱🇩🇪🇳🇴 (@littlealex@infosec.exchange) · 🔁 1 · ❤️ 9 · 💬 1&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;LittleAlex 🇺🇦🇮🇱🇩🇪🇳🇴 (@littlealex@infosec.exchange) · 🔁 1 · ❤️ 9 · 💬 2&lt;/small&gt;&lt;/p&gt;
 &lt;details&gt;&lt;summary&gt;Show post&lt;/summary&gt;&lt;p&gt;Für mich eines der spannendsten Ergebnisse auf dem &lt;a href="https://infosec.exchange/tags/40c3"&gt;#40c3&lt;/a&gt; war die Nutzung von Meshtastic. Neben der hohen Dichte an Nodes auf dem Kongress waren ja noch die Hamburger Nodes. Ich hatte erwartet, dass es ein einziger Packetstorm wird und gleich am 1. Tag dicht ist. Ich wollte sehen wie lange es dauert bis es kollabiert und wie viel länger es bei Meshcore dauert.&lt;br&gt;&lt;br&gt;Nun, Meshtastic ist nicht zusammengebrochen, trotz dass 90% Longfast genutzt haben. Das ist imho schon mal ein interessanter Fakt. Ich hab mal versucht einen Packetstorm zu erzeugen, hat auch für ein paar Minuten geklappt, aber der war auch ganz schnell verbei, sobald ich aufgehört hatte.&lt;br&gt;&lt;br&gt;Mein Fazit, Meshtastic ist hinreichend robust und die Vorteile von Meshcore, die man nicht von der Hand weisen kann,  nicht wirklich praktisch relevant.&lt;br&gt;&lt;br&gt;&lt;a href="https://infosec.exchange/tags/meshcore"&gt;#meshcore&lt;/a&gt; &lt;a href="https://infosec.exchange/tags/meshtastic"&gt;#meshtastic&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://c3me.sh"&gt;c3me.sh&lt;/a&gt;&lt;/p&gt;&lt;/details&gt;
 &lt;h3&gt;4. &lt;a href="https://mastodon.social/@unixtippse@mastodon.online/117886726218932719"&gt;@jens #Meshcore, started in 2024, has *extreme* slopware culture around it, on all …&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Martin Schmitt (@unixtippse@mastodon.online) · 🔁 0 · ❤️ 6 · 💬 3&lt;/small&gt;&lt;/p&gt;
